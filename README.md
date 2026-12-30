@@ -20,6 +20,8 @@ I approach business problems through organizational research, operational experi
 
 **Status:** Private project under development. Production adoption and financial impact are not claimed.
 
+**Public illustration:** [Fictional funding workflow demo](demos/funding-workflow/) — a newly created, AI-assisted Python example with four unit tests. It is not the original application's source code.
+
 ### Corporate Strategic Forecasting — Independent Research
 
 **Research question:** Can organizational sociology, competitive dynamics, and quantitative analysis help explain or forecast how businesses respond to competitors?
